@@ -1,1 +1,5 @@
-poolMetaData.json
+{
+  "name": "Jarvis Cardano",
+  "description": "Jarvis Testnet Stake Pool",
+  "ticker": "JRVS",
+  "homepage": "https://shortsbron-web.github.io/Jarvis-cardano-pool/"
